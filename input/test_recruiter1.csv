@@ -1,0 +1,5 @@
+Name,Email,Phone,Current_Company,Title,Location,Skills,LinkedIn,Years_Experience,Education,Degree,Field_Of_Study
+Linus Torvalds,torvalds@linux-foundation.org,(555) 123-4567,Linux Foundation,Creator of Linux,"Portland, OR","C, Assembly, Git",https://linkedin.com/in/torvalds,30,University of Helsinki,MSc,Computer Science
+,,,,,,,,,,,,
+Linus Torvalds,torvalds@linux-foundation.org,555-123-4567 x200,Open Source Foundation,Chief Architect,,,,35,,,,
+Carlos Rivera,,+52 55 1234 5678,Global Tech,DevOps Lead,Mexico City,"Docker, Kubernetes, CI CD",,10,,,,
