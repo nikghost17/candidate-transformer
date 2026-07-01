@@ -39,16 +39,19 @@ python --version
 Run these commands **once** to get the project ready on a fresh machine:
 
 ```powershell
-# 1. Navigate into the project folder
-cd candidate_transformer
+# 1. Clone the repository
+git clone https://github.com/nikghost17/candidate-transformer.git
 
-# 2. Create a virtual environment
+# 2. Navigate into the project folder
+cd candidate-transformer
+
+# 3. Create a virtual environment
 python -m venv venv
 
-# 3. Activate the virtual environment (Windows PowerShell)
+# 4. Activate the virtual environment (Windows PowerShell)
 .\venv\Scripts\Activate.ps1
 
-# 4. Install all dependencies
+# 5. Install all dependencies
 pip install -r requirements.txt
 ```
 
